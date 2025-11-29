@@ -1,0 +1,25 @@
+# Xcode & Swift ignores
+Build/
+DerivedData/
+xcuserdata/
+*.xcworkspace
+*.xcuserstate
+
+# SPM
+/.swiftpm
+/.build
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+
+# Others
+.DS_Store
